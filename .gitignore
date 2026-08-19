@@ -1,0 +1,81 @@
+# =========================
+# TrafficSENSE - .gitignore
+# =========================
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Python cache / compiled files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python tooling / test caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- Packaging / build outputs ---
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Logs / temporary files ---
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# --- Runtime / generated outputs ---
+runs/
+results/
+outputs/
+output/
+prediction/
+predictions/
+
+# --- Uploaded / temporary media ---
+uploads/
+temp_uploads/
+
+# --- Common generated video files ---
+*.avi
+
+# Keep project source/config/data definitions tracked.
+# NOTE:
+# Do NOT blindly ignore *.pt, *.onnx, *.mp4, *.jpg, *.png, *.yaml, or *.json
+# because TrafficSENSE may legitimately need model weights, demo media,
+# calibration files, ROI data, or configuration files in the repository.
